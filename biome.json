@@ -1,18 +1,20 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.4.12/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
   "vcs": {
     "enabled": true,
     "clientKind": "git",
     "useIgnoreFile": true
   },
   "files": {
-    "ignoreUnknown": false
+    "ignoreUnknown": false,
+    "includes": ["**", "!**/public", "!**/coverage", "!**/dist"]
   },
   "formatter": {
     "enabled": true,
     "indentStyle": "space",
     "indentWidth": 2,
-    "lineWidth": 120
+    "lineWidth": 120,
+    "includes": ["**", "!**/*.md", "!**/*.yml", "!**/*.yaml"]
   },
   "linter": {
     "enabled": true,
@@ -20,7 +22,10 @@
       "solid": "all"
     },
     "rules": {
-      "recommended": true,
+      "preset": "recommended",
+      "a11y": {
+        "noSvgWithoutTitle": "off"
+      },
       "style": {
         "noNestedTernary": "error",
         "useConsistentArrayType": "error"
