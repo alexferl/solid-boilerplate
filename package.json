@@ -4,8 +4,8 @@
   "description": "A lightweight and modern starter template for building web applications using Solid and Vite with fast builds, hot module replacement, and production-ready configurations",
   "type": "module",
   "engines": {
-    "node": ">=24.0.0",
-    "npm": ">=10.0.0"
+    "node": ">=26.0.0",
+    "npm": ">=11.0.0"
   },
   "repository": {
     "type": "git",
@@ -25,20 +25,23 @@
     "test:ui": "vitest --ui",
     "coverage": "vitest run --coverage",
     "coverage:ui": "vitest run --coverage && open coverage/index.html",
-    "lint": "biome check --write"
+    "lint": "biome check",
+    "lint:fix": "biome check --write"
   },
   "dependencies": {
-    "@solidjs/router": "0.16.1",
-    "solid-js": "1.9.12"
+    "@solidjs/router": "2.0.1",
+    "@solidjs/web": "2.0.4",
+    "solid-js": "2.0.4"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.4.12",
-    "@solidjs/testing-library": "0.8.10",
-    "@vitest/coverage-v8": "4.1.5",
-    "@vitest/ui": "4.1.5",
-    "jsdom": "29.0.2",
-    "vite": "8.0.9",
-    "vite-plugin-solid": "2.11.12",
-    "vitest": "4.1.5"
+    "@biomejs/biome": "2.6.9",
+    "@solidjs/testing-library": "1.0.0-rc.2",
+    "@solidjs/vite-plugin": "3.0.1",
+    "@testing-library/jest-dom": "7.0.1",
+    "@vitest/coverage-v8": "5.1.2",
+    "@vitest/ui": "5.1.2",
+    "jsdom": "31.0.1",
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
   }
 }

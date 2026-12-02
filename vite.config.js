@@ -1,6 +1,6 @@
-import { resolve } from "node:path"
+import path from "node:path"
 
-import solid from "vite-plugin-solid"
+import solid from "@solidjs/vite-plugin"
 
 import { defineConfig } from "vitest/config"
 
@@ -9,7 +9,7 @@ export default defineConfig({
 
   resolve: {
     alias: {
-      "@": resolve(__dirname, "./"),
+      "@": path.resolve(import.meta.dirname, "./"),
     },
   },
 

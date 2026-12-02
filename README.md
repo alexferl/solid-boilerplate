@@ -1,13 +1,22 @@
 # solid-boilerplate
 
+[![CI](https://github.com/alexferl/solid-boilerplate/actions/workflows/ci.yml/badge.svg)](https://github.com/alexferl/solid-boilerplate/actions/workflows/ci.yml)
+[![Coverage Status](https://coveralls.io/repos/github/alexferl/solid-boilerplate/badge.svg?branch=master)](https://coveralls.io/github/alexferl/solid-boilerplate?branch=master)
+
 `solid-boilerplate` is a lightweight and modern starter template designed to help developers quickly build web applications using [Solid](https://solidjs.com/) and [Vite](https://vite.dev/). This boilerplate provides an optimized development environment with fast builds, hot module replacement, and production-ready configurations.
 
 ## Features
-- Solid: A performant and reactive JavaScript library for building user interfaces.
+- Solid 2: A performant and reactive JavaScript library for building user interfaces.
+- Solid Router 2: Type-inferred, config-driven routing with typed paths.
 - Vite: A blazing-fast build tool for modern web projects.
 - Development Server: Instant feedback with hot module replacement during development.
 - Production Build: Optimized builds ready for deployment.
 - Linting: Integrated code quality checks using [Biome](https://biomejs.dev/).
+- Test coverage uploaded to [Coveralls](https://coveralls.io).
+
+## Requirements
+- Node.js 26+
+- npm 11+
 
 ## Getting Started
 
@@ -23,7 +32,8 @@
 - `npm run coverage:ui` - Runs tests with coverage and opens the HTML report in your browser
 
 ### Code Quality
-- `npm run lint` - Runs Biome to check and automatically fix code style issues
+- `npm run lint` - Runs Biome to check code style and lint rules
+- `npm run lint:fix` - Runs Biome and applies safe fixes
 
 ## Deployment
 
@@ -59,3 +69,7 @@ The included Caddy configuration (`etc/caddy/Caddyfile`) provides:
 - Non-root user for enhanced security
 - Static file serving with proper MIME types
 - Production-ready security configuration
+
+## License
+
+[MIT](LICENSE)
