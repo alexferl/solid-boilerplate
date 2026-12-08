@@ -1,6 +1,7 @@
 import { useLocation } from "@solidjs/router"
+import type { Component } from "solid-js"
 
-export function Header() {
+export const Header: Component = () => {
   const location = useLocation()
 
   return (

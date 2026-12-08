@@ -1,6 +1,7 @@
 import { createRouter } from "@solidjs/router"
-import { NotFound } from "./pages/_404.jsx"
-import { Home } from "./pages/Home/index.jsx"
+
+import { NotFound } from "./pages/_404"
+import { Home } from "./pages/Home"
 
 export const Router = createRouter({
   routes: [

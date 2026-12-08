@@ -1,7 +1,6 @@
 import path from "node:path"
 
 import solid from "@solidjs/vite-plugin"
-
 import { defineConfig } from "vitest/config"
 
 export default defineConfig({
@@ -23,11 +22,12 @@ export default defineConfig({
 
   test: {
     environment: "jsdom",
+    setupFiles: ["./test/setup.ts"],
     coverage: {
       provider: "v8",
       reporter: ["text", "json", "html", "lcov"],
       reportsDirectory: "./coverage",
-      exclude: ["tests/**", "examples/**", "docs/**", "*.config.js", "**/*.test.js", "coverage/**"],
+      exclude: ["tests/**", "examples/**", "docs/**", "*.config.ts", "**/*.test.ts", "**/*.test.tsx", "coverage/**"],
     },
   },
 })

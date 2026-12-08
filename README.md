@@ -8,6 +8,7 @@
 ## Features
 - Solid 2: A performant and reactive JavaScript library for building user interfaces.
 - Solid Router 2: Type-inferred, config-driven routing with typed paths.
+- TypeScript: End-to-end type safety with `tsc --noEmit` in the build and CI.
 - Vite: A blazing-fast build tool for modern web projects.
 - Development Server: Instant feedback with hot module replacement during development.
 - Production Build: Optimized builds ready for deployment.
@@ -22,7 +23,8 @@
 
 ### Development
 - `npm run dev` - Starts a dev server at http://localhost:5173/
-- `npm run build` - Builds for production, emitting to `dist/`. Pre-renders all found routes in app to static HTML
+- `npm run build` - Type-checks, then builds for production, emitting to `dist/`. Pre-renders all found routes in app to static HTML
+- `npm run typecheck` - Runs `tsc --noEmit` to check types
 - `npm run preview` - Starts a server at http://localhost:4173/ to test production build locally
 
 ### Testing

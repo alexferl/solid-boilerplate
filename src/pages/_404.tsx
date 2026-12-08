@@ -1,4 +1,6 @@
-export function NotFound() {
+import type { Component } from "solid-js"
+
+export const NotFound: Component = () => {
   return (
     <section>
       <h1>404: Not Found</h1>
