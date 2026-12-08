@@ -4,9 +4,9 @@
 # Include only what the Dockerfile needs for the build
 !package.json
 !package-lock.json
-!vite.config.js
+!vite.config.ts
 !index.html
-!jsconfig.json
+!tsconfig.json
 !biome.json
 !src/
 !public/

@@ -1,7 +1,24 @@
+import type { Component } from "solid-js"
+
 import solidLogo from "@/src/assets/solid.svg"
 import "./style.css"
 
-export function Home() {
+interface ResourceProps {
+  title: string
+  description: string
+  href: string
+}
+
+const Resource: Component<ResourceProps> = (props) => {
+  return (
+    <a href={props.href} target="_blank" class="resource" rel="noreferrer">
+      <h2>{props.title}</h2>
+      <p>{props.description}</p>
+    </a>
+  )
+}
+
+export const Home: Component = () => {
   return (
     <div class="home">
       <a href="https://solidjs.com" target="_blank" rel="noreferrer">
@@ -26,14 +43,5 @@ export function Home() {
         />
       </section>
     </div>
-  )
-}
-
-function Resource(props) {
-  return (
-    <a href={props.href} target="_blank" class="resource" rel="noreferrer">
-      <h2>{props.title}</h2>
-      <p>{props.description}</p>
-    </a>
   )
 }
