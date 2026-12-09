@@ -1,9 +1,9 @@
-# solid-boilerplate
+# solid-vite-starter
 
-[![CI](https://github.com/alexferl/solid-boilerplate/actions/workflows/ci.yml/badge.svg)](https://github.com/alexferl/solid-boilerplate/actions/workflows/ci.yml)
-[![Coverage Status](https://coveralls.io/repos/github/alexferl/solid-boilerplate/badge.svg?branch=master)](https://coveralls.io/github/alexferl/solid-boilerplate?branch=master)
+[![CI](https://github.com/alexferl/solid-vite-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/alexferl/solid-vite-starter/actions/workflows/ci.yml)
+[![Coverage Status](https://coveralls.io/repos/github/alexferl/solid-vite-starter/badge.svg?branch=master)](https://coveralls.io/github/alexferl/solid-vite-starter?branch=master)
 
-`solid-boilerplate` is a lightweight and modern starter template designed to help developers quickly build web applications using [Solid](https://solidjs.com/) and [Vite](https://vite.dev/). This boilerplate provides an optimized development environment with fast builds, hot module replacement, and production-ready configurations.
+`solid-vite-starter` is a lightweight and modern starter template designed to help developers quickly build web applications using [Solid](https://solidjs.com/) and [Vite](https://vite.dev/). This starter provides an optimized development environment with fast builds, hot module replacement, and production-ready configurations.
 
 ## Features
 - Solid 2: A performant and reactive JavaScript library for building user interfaces.
@@ -41,7 +41,7 @@
 
 ### Docker
 
-This boilerplate includes a production-ready Docker setup using Caddy as the web server.
+This starter includes a production-ready Docker setup using Caddy as the web server.
 
 **Build the Docker image:**
 ```bash

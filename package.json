@@ -1,5 +1,5 @@
 {
-  "name": "solid-boilerplate",
+  "name": "solid-vite-starter",
   "version": "0.0.0",
   "description": "A lightweight and modern starter template for building web applications using Solid and Vite with fast builds, hot module replacement, and production-ready configurations",
   "type": "module",
@@ -9,14 +9,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/alexferl/solid-boilerplate.git"
+    "url": "git+https://github.com/alexferl/solid-vite-starter.git"
   },
   "author": "alexferl",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/alexferl/solid-boilerplate/issues"
+    "url": "https://github.com/alexferl/solid-vite-starter/issues"
   },
-  "homepage": "https://github.com/alexferl/solid-boilerplate#readme",
+  "homepage": "https://github.com/alexferl/solid-vite-starter#readme",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
